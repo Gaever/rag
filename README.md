@@ -1,13 +1,3 @@
-# Grounded RAG
-
-Production: `http://202.10.48.59/rag`
-
-Basic Auth:
-
-- Login: `ragadmin`
-- Password: `RagBali!2026#Safe`
-
-HTTP не шифрует Basic Auth. Для чувствительных данных используйте VPN либо домен с TLS.
 
 ## Архитектура
 
