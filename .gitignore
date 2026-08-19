@@ -1,0 +1,6 @@
+node_modules/
+.next/
+data/index.json
+data/state.json
+.env
+autoresearch-rag-answer/outputs/

@@ -1,0 +1,4 @@
+experiment\tscore\tmax_score\tpass_rate\tstatus\tdescription
+0\t19\t25\t76.0%\tbaseline\toriginal skill after engine gate fix
+1\t23\t25\t92.0%\tkeep\tpreserve source uncertainty and attribution
+2\t15\t15\t100.0%\tkeep\tretrieve follow-ups using recent user turns

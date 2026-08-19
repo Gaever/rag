@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grounded RAG Answer"
+  short_description: "Answer only from cited selected sources"
+  default_prompt: "Use $rag-answer to answer only from selected source evidence, cite every claim, and expose contradictions."
